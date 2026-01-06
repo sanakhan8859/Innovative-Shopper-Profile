@@ -1,0 +1,17 @@
+{
+  "id": "2858cc33-fbb1-4389-a71d-1e2dc1101728",
+  "name": "Untitled Page",
+  "storyboards": [
+    {
+      "id": "f3915810-897c-4c56-9d25-5d99f0e10061",
+      "type": "APPLICATION",
+      "route": "/",
+      "width": 1512,
+      "height": 982,
+      "x": 0,
+      "y": 0,
+      "zIndex": 0
+    }
+  ],
+  "config_version": "1.0.0"
+}
